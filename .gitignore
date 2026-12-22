@@ -1,0 +1,19 @@
+# Environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Go binaries & build artifacts
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
